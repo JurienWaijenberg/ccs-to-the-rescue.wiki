@@ -14,14 +14,16 @@ In week twee ben ik begonnen met de basis van de graafmachine. Omdat er meerdere
 
 ### Feedback
 
-
+De feedback die ik van Sanne heb gekregen was goed. Hij gaf aan dat de manier waarom ik nesting heb gebruikt de enige manier is waarop dit goed werkt. Tijdens dit gesprek hebben we het hierna voornaamelijk over de vervolg stappen gehad. Zelf wilde ik graag de graafmachine ook laten rijden. Sanne kwam met het idee om dit op scroll te doen. Deze techniek kende ik nog niet in CSS maar is wel de perfecte manier om dit te doen. Door deze link heb ik een nieuwe techniek kunnen toepassen waardoor je kan animeren op scroll. Daarnaast gaf hij aan dat het misschien wel leuk is als de graafmachine te besturen is vanuit de gameboy. Zo komen beide ideeën terug en is de bediening ook gelijk opgelost.
 
 ## Week 3
 
+Ontdanks de goeie feedback van de week hiervoor is het me niet gelukt om veel verder te komen. Ik ben deze week erg druk geweest met het zoeken van een stage. Dit is gelukkig wel gelukt waardoor ik me nu ook weer kan focussen op deze opdracht. Ik heb wel de bewegingen van de kraan iets uitgebreid, je kan hem nu acht kanten op bewegen. Ook is de besturing wat verbeterd. De kan nu een knop vastpakken waarmee je over vlakken kan hoveren om de kraan te besturen. Daarnaast heb ik een klein begin gemaakt aan de scroll animatie. Deze heb ik wel werkend gekregen maar niet op de manier waarop ik het uiteindelijk wil gebruiken.
 
 ### Feedback
+
+Omdat het niet gelukt is om heel veel verder te komen is het ook niet mogelijk om heel veel feedback te geven. We hebben het even over mijn stage gehad en over de punten die ik aankomende week ga oppakken.
 
 ## Week 4
 
-
-### Feedback
+De laatste week. Deze week heb ik hard gewerkt om veel nieuwe veatures toe te voegen. Het animeren op scroll is eindelijk gelukt op de manier zoals ik dat wil. Wanneer je scrolled blijft de graafmahine op zijn plek en de wereld daaromheen scrolled voorbij. Naast dat de wereld voorbij beweegt zie je ook dat de rupsbanden mee animeren. Omdat alles op scroll is maakt het dus niet uit hoe snel of langzaam je scrolled. Alles blijft gelijk aan elkaar. De wereld waarin de graafmachine zit heb ik ook redelijk verder uit gewerkt. Over de hele weg rij je nu tussen de bomen. In het begin zijn een aantal mario figuren te zien waarvan het idee is dat je die kan oppakken en naar de groen mario pijp kan brengen om het spel te starten. Het iedee hierachter komt omdat het me ook gelukt is om de gaeboy te maken. Naast alle animaties heb ik een gameboy nagemaakt waarmee je de graafmachine kunt bedienen. Met de twee knoppen aan de rechter zijde kan je de kraan 180 graden draaien. Ook draaid de besturing me zonder dat je dit ziet. Dit zorgt er voor dat de bediening logisch blijft. Daarnaast heb ik een titel toegevoegd met een speciaal CSS font. Dit is een multicolor font wat qua stijl erg goed bij de opdracht past. Ook dit is iets wat ik heb geleerd tijdens de weeklynerds en hier heb toegepast.
