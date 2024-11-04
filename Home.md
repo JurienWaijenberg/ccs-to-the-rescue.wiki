@@ -14,7 +14,7 @@ In week twee ben ik begonnen met de basis van de graafmachine. Omdat er meerdere
 
 ### Feedback
 
-De feedback die ik van Sanne heb gekregen was goed. Hij gaf aan dat de manier waarom ik nesting heb gebruikt de enige manier is waarop dit goed werkt. Tijdens dit gesprek hebben we het hierna voornaamelijk over de vervolg stappen gehad. Zelf wilde ik graag de graafmachine ook laten rijden. Sanne kwam met het idee om dit op scroll te doen. Deze techniek kende ik nog niet in CSS maar is wel de perfecte manier om dit te doen. Door deze link heb ik een nieuwe techniek kunnen toepassen waardoor je kan animeren op scroll. Daarnaast gaf hij aan dat het misschien wel leuk is als de graafmachine te besturen is vanuit de gameboy. Zo komen beide ideeën terug en is de bediening ook gelijk opgelost.
+De feedback die ik van Sanne heb gekregen was goed. Hij gaf aan dat de manier waarom ik nesting heb gebruikt de enige manier is waarop dit goed werkt. Tijdens dit gesprek hebben we het hierna voornaamelijk over de vervolg stappen gehad. Zelf wilde ik graag de graafmachine ook laten rijden. Sanne kwam met het idee om dit op scroll te doen. Deze techniek kende ik nog niet in CSS maar is wel de perfecte manier om dit te doen. Door deze [link](https://scroll-driven-animations.style/) heb ik een nieuwe techniek kunnen toepassen waardoor je kan animeren op scroll. Daarnaast gaf hij aan dat het misschien wel leuk is als de graafmachine te besturen is vanuit de gameboy. Zo komen beide ideeën terug en is de bediening ook gelijk opgelost.
 
 ## Week 3
 
